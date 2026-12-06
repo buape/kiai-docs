@@ -41,5 +41,5 @@ jobs:
             This update was automatically created by a GitHub Action.
           branch: buapebot/update-kiai-docs-submodule
           delete-branch: true
-          reviewers: thewilloftheshadow
+          reviewers: 4shadowed
           base: main 
