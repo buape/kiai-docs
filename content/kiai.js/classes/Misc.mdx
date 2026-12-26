@@ -98,6 +98,26 @@ title: Misc
 
 ***
 
+### getInstance()
+
+> **getInstance**(`guildId`): [`Promise`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Promise)\<[`InstanceStatus`](/docs/kiai.js/type-aliases/InstanceStatus)\>
+
+Get the whitelabel instance serving a guild, or the main Kiai instance.
+
+Private route, available by request. Requires at least one permission in the guild.
+
+#### Parameters
+
+| Parameter | Type |
+| ------ | ------ |
+| `guildId` | `string` |
+
+#### Returns
+
+[`Promise`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Promise)\<[`InstanceStatus`](/docs/kiai.js/type-aliases/InstanceStatus)\>
+
+***
+
 ### getMemberBlacklist()
 
 > **getMemberBlacklist**(`guildId`, `userId`): [`Promise`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Promise)\<[`BlacklistStatus`](/docs/kiai.js/type-aliases/BlacklistStatus)\>
